@@ -6,8 +6,6 @@ on:
         description: Verify only the fixed Slack failure destination
         type: boolean
         default: false
-  schedule:
-    - cron: '*/5 * * * *'
 permissions:
   contents: read
 concurrency:
